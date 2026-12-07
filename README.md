@@ -62,6 +62,7 @@ Alex is fictional. No real person's data is in this repo.
 - `skill.yaml` - skill name, title, description, and category.
 - `references/onboarding.md` - the safety screen, the five core questions, and optional detail.
 - `references/personalisation.md` - the decision rules for adapting the template.
+- `references/app.md` - the workout app spec: stack, data model, storage, screens and acceptance checks.
 - `references/routine.md` - one worked example routine (intermediate, 4 days), progression, deload, protein, cardio, and logging behaviour, with sources.
 - `LICENSE` - MIT license.
 - `.gitignore` - keeps personal data, logs, photos, and credentials out of the repo.

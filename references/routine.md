@@ -107,7 +107,7 @@ Total: 30 exercises (24 core + 6 bonus).
 
 ## Sources
 
-- [Unverified: check the volume, issue and pages before publishing] Currier BS et al. ACSM Position Stand: Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults. Med Sci Sports Exerc. 2026;58(4):851-872.
+- American College of Sports Medicine. ACSM Position Stand: Progression models in resistance training for healthy adults. Med Sci Sports Exerc. 2009;41(3):687-708. doi:10.1249/MSS.0b013e3181915670
 - Schoenfeld BJ, Ogborn D, Krieger JW. Dose-response relationship between weekly resistance training volume and increases in muscle mass. J Sports Sci. 2017;35(11):1073-1082.
 - Schoenfeld BJ, Grgic J, Krieger J. How many times per week should a muscle be trained to maximize muscle hypertrophy? J Sports Sci. 2019;37(11):1286-1295.
 - Jager R et al. ISSN Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20.
