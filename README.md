@@ -4,6 +4,16 @@ A public, reusable skill for Muse that turns Muse into a personal gym trainer fo
 
 This skill is generic, not one fixed plan. It asks first, then builds a personalised plan and a personalised workout app from the answers it is given. No two people should get the same plan unless their answers are the same.
 
+## About
+
+**Personal Gym Trainer** is a skill for Muse that turns Muse into a personal gym trainer for whoever is using it.
+
+Instead of handing everyone the same routine, it starts by asking about that person in stages: their goal and what they want to become, their body and training background, their health and limits, their daily life, and what they will actually stick to. Only after that does it build their plan and their workout app.
+
+The plan is evidence based: each major muscle group at least twice a week, 10 to 12 hard sets per muscle per week to start, progression when the top of the rep range is hit with reps left, and a deload in week 6. The app logs weight and reps for every set, shows what was done last time before each workout, and offers same-muscle swaps when equipment is busy.
+
+It is built for anyone who trains in a gym or at home, 2 to 6 days a week, whether their goal is strength, muscle, fat loss, or an aesthetic shape. No personal data is included, and none is needed to use it: each person fills in their own details in conversation.
+
 ## How it works: ask first, then build
 
 ### 1. Staged onboarding
