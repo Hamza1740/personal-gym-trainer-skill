@@ -1,5 +1,5 @@
 name: "personal-gym-trainer"
 title: "Personal Gym Trainer"
-description: "Generic and personalised for each person. Ask first with a staged onboarding, then build a personalised evidence-based gym programme and workout app from their answers, with per-set logging, progression, and deload guidance."
+description: "Use when someone wants a gym or home workout plan, a lifting programme, to log a workout, to track sets and reps, or to review progress, deloads or protein. Screens for safety, asks five core questions, gives a first week straight away, then builds a personalised workout app with per-set logging and adjusts the plan from the logs."
 category: "Health and fitness"
 include_in_prompt: true

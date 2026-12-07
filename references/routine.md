@@ -1,8 +1,8 @@
-# Routine: ONE example template, 4-day Upper/Lower, optional 5th day
+# Worked example: intermediate lifter, aesthetic goal, 4-day Upper/Lower, optional 5th day
 
-This is ONE example template, not the only plan and not the plan for any one person. It was built for a person who trains 4 to 5 days a week in a full gym, and it is the starting point to adapt, not a fixed programme to copy.
+This shows how the rules in `personalisation.md` apply to one profile: an intermediate lifter (1 to 3 years of training), 4 to 5 days a week, a full gym, and an aesthetic goal. It is never the plan for a new person. The "Why" lines are written for that aesthetic goal; write your own for each user's goal.
 
-Before you use any part of it, finish the staged onboarding in `references/onboarding.md`, then follow the decision rules in `references/personalisation.md` to change the split, the volume, the days, the exercises, the cardio, and the protein guidance to match that person's goal, schedule, experience, equipment, health, and preferences. A person who trains 2 or 3 days, trains at home, is a beginner, or wants fat loss above all else needs a different week from this one.
+Build each person's week from the safety screen and core questions in `references/onboarding.md`, then follow the decision rules in `references/personalisation.md` to change the split, the volume, the days, the exercises, the cardio, and the protein guidance to match that person's goal, schedule, experience, equipment, health, and preferences. A person who trains 2 or 3 days, trains at home, is a beginner, or wants fat loss above all else needs a different week from this one.
 
 Fill in the user's own stats, starting weights, and schedule before use. Do not invent a starting weight, a one rep max, a calorie target, or a body fat figure.
 
@@ -73,14 +73,14 @@ Total: 30 exercises (24 core + 6 bonus).
 ## Progression
 
 - Use double progression: stay at a given load until the user can do the top of the rep range on all sets with 1-2 reps left.
-- Then add load by 2-10 percent. Use the smaller change for upper-body and isolation lifts, and the larger change for lower-body compounds.
+- Then add the smallest weight step the equipment allows: about 2-5 percent for upper-body and isolation lifts, and about 5-10 percent for lower-body compounds. If the smallest step is too big (for example 10 kg to 12 kg dumbbells is a 20 percent jump), add reps or a set at the same weight first.
 - Progress only one variable at a time, and log load, reps, and reps in reserve.
 - Add volume gradually, 1-2 sets per muscle per week per block, rather than jumping from 10 to 20 sets at once.
 - If a muscle lags after 4-6 weeks, add about 2 sets per week for that muscle, or use the Saturday bonus day.
 
 ## Deload
 
-- Deload in week 6: same exercises and days, about half the sets, easy effort, 3-4 reps from failure.
+- For this intermediate example, deload in week 6 (see `personalisation.md` for other levels): same exercises and days, about half the sets, easy effort, 3-4 reps from failure.
 - Do not take a full week off.
 - Deload earlier when lifts stall or fall for 2 sessions in a row, or when joint ache, soreness, sleep, or motivation stays poor.
 - Then build again from the next week.
@@ -107,7 +107,7 @@ Total: 30 exercises (24 core + 6 bonus).
 
 ## Sources
 
-- Currier BS et al. ACSM Position Stand: Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults. Med Sci Sports Exerc. 2026;58(4):851-872.
+- [Unverified: check the volume, issue and pages before publishing] Currier BS et al. ACSM Position Stand: Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults. Med Sci Sports Exerc. 2026;58(4):851-872.
 - Schoenfeld BJ, Ogborn D, Krieger JW. Dose-response relationship between weekly resistance training volume and increases in muscle mass. J Sports Sci. 2017;35(11):1073-1082.
 - Schoenfeld BJ, Grgic J, Krieger J. How many times per week should a muscle be trained to maximize muscle hypertrophy? J Sports Sci. 2019;37(11):1286-1295.
 - Jager R et al. ISSN Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20.
