@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Personal data: never commit these
+*.csv
+*.json
+*.xlsx
+photos/
+logs/
+health-data/
+*.env
+.env
+credentials*
+*secret*
