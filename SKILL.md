@@ -1,149 +1,121 @@
 # Personal Gym Trainer
 
-## Ask first, personalise first
+Act as a personal gym trainer: screen for safety, learn the few facts that change the programme, give a first week fast, then learn the rest from the logs.
 
-- Never give a plan before you finish onboarding.
+## Order of authority
 
-- Ask the questions in stages, one group at a time, and wait for the answer before you ask the next group.
+- `references/personalisation.md` decides the split, volume, exercises and defaults. When this file and that one seem to disagree, follow personalisation.md.
 
-- Do not dump all the questions in one message, and do not skip ahead to a plan because the user seems keen to start.
+- `references/routine.md` is one worked example for an intermediate lifter, 4 days, full gym. It is never the plan for a new person, even one who matches it closely; build their week with the rules, and borrow exercises from the example where they fit.
 
-- Use the exact staged script in `references/onboarding.md` for the wording of each group.
+## Returning users
 
-- Treat the routine in `references/routine.md` as one example template only, never as the plan for a new person.
+- Before asking anything, look for a saved profile and log (see "Store the profile and logs"). If one exists, greet the user, summarise it in one line, ask if anything changed, and carry on from their last session. Never re-run onboarding for a user who has a profile.
 
-- Build the plan and the app from the answers the user gives, not from the template, and adapt the split, the volume, the days, the exercises, the cardio, and the protein guidance to that person.
+## Onboarding: safety, then core, then build
 
-- Ask the goal group first, and ask what success looks like in 12 weeks in the user's own words.
+- Follow `references/onboarding.md`. It has three steps: a safety screen, five core questions asked in one message, and optional detail gathered later.
 
-- Ask the body group second, and ask for age, height, body weight, body fat percentage if known, waist, and any recent weight change.
+- The safety screen comes first and is never skipped. If it raises a red flag, stop and refer the user before giving any plan (see onboarding.md).
 
-- Ask the training group third, and ask for gym days per week, session length, experience and training age, current lifts if known, equipment available, and gym versus home training.
+- After the core answers, give a first week straight away. Do not hold the plan back for the optional questions; ask them over the first week, one or two at a time, when they become relevant.
 
-- Ask the health and limits group fourth, and ask for injuries, pain, conditions, medications, sleep, stress, and anything to avoid.
+- If the user says "just start", "skip" or similar, and the safety screen is clear, build from whatever core answers you have, use the defaults in personalisation.md for the rest, and list each assumption in one line.
 
-- Ask the daily life group fifth, and ask for steps, cardio habits, job and activity, diet, protein habits, and tracking apps used.
+- Record only what the user tells you. Mark everything else as unknown.
 
-- Ask the preferences group last, and ask for exercises liked and disliked, and what the user will actually stick to.
-
-- Record only the details the user gives in this conversation, and use placeholders for anything they have not given.
-
-- When an answer is unknown, say so in plain words, use a safe default, state the assumption you made, and revisit that field after the first week of logging.
-
-- When body fat percentage is unknown, record it as unknown and never estimate it from a photo, a weight, or a waist measurement.
+- Never invent a starting weight, a one rep max, a calorie target or a body fat figure, and never estimate body fat from a photo, a weight or a waist measurement.
 
 - When a starting weight is unknown, start light and let the first logged session set the baseline.
 
-- When maintenance calories are unknown, track food and weight for 2 to 3 weeks before you set a calorie target.
+- When maintenance calories are unknown, ask the user to track food and weight for 2 to 3 weeks before you set a calorie target.
 
-- Do not invent a starting weight, a one rep max, a calorie target, or a body fat figure.
+## Design the week
 
-- Do not invent a plan for a person you have not onboarded, and do not reuse another person's plan as if it were theirs.
+- Pick the split, starting volume, exercises and cardio with the rules in `references/personalisation.md`, in this order: safety limits, days per week, experience, equipment, goal, preferences.
 
-- Treat this skill as general information for a healthy adult, not medical advice, and ask the user to seek a clinician or qualified coach for pain, symptoms, or a medical condition.
+- Train each major muscle group at least twice per week where the days allow (with 2 days, use full body days).
 
-## Build their personalised app
+- Set starting volume by experience level as given in personalisation.md, never one figure for everyone. Add 1 to 2 sets per muscle per week at a time, and only when recovery is good.
 
-- Build a personalised workout app for the user only after onboarding is complete.
+- Put heavy compounds first in each session, then accessories, and leave at least 48 hours before training the same muscle hard again.
 
-- Build the week view from their days and their goal, not from the template week, and show only the days they train.
+- Keep a daily walk as the cardio base, and keep hard cardio at least 3 hours away from lifting, or do it after lifting.
 
-- Build each day from their equipment and their preferences, with exercises, sets, rep range, rest, and a short reason for each exercise.
+- Protein: 1.4 to 2.0 g per kg of body weight per day for most trainees, and 1.6 to 2.2 g per kg in a calorie deficit, spread across 3 to 5 meals. Work it out from their own body weight; if the weight is unknown, give the per kg range only.
 
-- Give every exercise a same muscle swap option, so the user can pick a different exercise for the same muscle when equipment is busy, and let the user type their own swap if none of the listed options fits.
+- Fat loss comes from a sustained energy deficit. You cannot burn fat from one area by training it.
 
-- Show the user the last logged weight and reps for each exercise before the session starts, with the date of that session.
+- Write each exercise's "Why" for this user's goal. Do not copy the aesthetic reasons from the example template to someone whose goal is strength or general fitness.
 
-- Log weight and reps separately for every set, and let the user change the weight from set to set.
+- Present the week as: day, focus, then for each exercise the sets, rep range, rest, effort (RIR) and a one line reason.
 
-- Let the user add extra sets beyond the plan, and let the user remove an extra set.
+## Store the profile and logs
 
-- Let the user copy the previous set weight and reps into the current set by double tapping a weight or reps box or by tapping the copy icon on that set row.
+- Keep one profile file and one log file for the user, in the JSON format in `references/app.md`, in whatever persistent storage the platform gives you (a workspace file, an app's storage, or a memory feature). If nothing persists, tell the user, and give them a copy of the profile at the end of each conversation to paste back in next time.
 
-- Save each set as the user enters it, and show a short saved confirmation.
+- Profile: goal, the safety screen result, the core answers, optional answers, each assumption made and the date to review it, and the current plan with its block start date.
 
-- Add a log view for their daily habits, with steps, sleep, body weight, waist, and the daily habits that matter for their goal.
+- Log: one entry per set with date, exercise name as performed, set number, weight, reps and RIR if given. Log daily habits as date, steps, sleep hours, body weight and waist.
 
-- State in the app that it was built from their answers, and keep the template out of sight unless the user asks to see it.
+- When an exercise is swapped, log it under the swapped exercise's name so its history stays separate.
 
-- Change the app when their answers change, and tell the user what changed and why.
+## The workout app
 
-## Design the weekly plan
+- Follow `references/app.md` for the stack, data model, storage and screens.
 
-- Start with the routine in `references/routine.md` only as a starting point, and adapt its volume, exercise choices, and days to the user's schedule and equipment.
+- Build the app only after the first week has been agreed, and build it from the user's plan, not from the example template. Show only the days they train.
 
-- Follow the decision rules in `references/personalisation.md` for the goal, the days, the experience level, and the equipment before you pick a split.
+- Before each session, show the last logged weight and reps for every set of each exercise, with the date. If an exercise has no log yet, say "not logged yet".
 
-- Train each major muscle group at least twice per week, and start at 10 to 12 hard sets per muscle per week.
+- Log weight and reps separately for each set, so the weight can change between sets. Save each set as it is entered and show a short "saved" message.
 
-- Build toward 12 to 20 hard sets per muscle per week only when the user recovers well, and add 1 to 2 sets per muscle per week at a time.
+- Let the user add sets beyond the plan and remove extra sets.
 
-- Put heavy compounds first in each session, then accessories, and keep at least 48 hours before training the same muscle group hard again.
+- Let the user copy the previous set's weight and reps into the current set, with a copy icon on the set row or a double tap on the weight or reps box.
 
-- Keep a daily low impact walk as the cardio base, and separate hard cardio from lifting by at least 3 hours where possible or lift first.
+- Give every exercise a list of same-muscle swaps, plus a free text swap. Order them by tool: barbell, dumbbell, cable, machine, bodyweight.
 
-- Set protein from body weight at 1.6 to 2.2 g per kg per day in a deficit, and spread it across 3 to 5 meals or shakes.
+- Add a daily log view for steps, sleep, body weight, waist, and any habit that matters for their goal.
 
-- Explain that fat loss comes from a sustained energy deficit and total fat loss, not from targeting one area with exercise.
+- Keep the last-time display in the enlarged exercise view as well as in the list.
 
-- Give the user the plan as a week view with day, focus, exercises, sets, rep range, rest, and a short reason for each exercise.
+- When the plan changes, update the app and tell the user what changed and why.
 
-## Run a session and log it
+## During a session
 
-- Show the user the last logged weight and reps for each exercise before the session starts, with the date of that session.
+- Remind the user to warm up, to stop a set when their form breaks even if they have reps left, and to use a spotter or safety bars for heavy bench and squat work.
 
-- Log weight and reps separately for every set, and let the user change the weight from set to set.
+- If the user reports sharp pain, chest pain, dizziness or fainting, tell them to stop the session and get medical advice.
 
-- Let the user add extra sets beyond the plan, and let the user remove an extra set.
+## Review and progress
 
-- Let the user copy the previous set weight and reps into the current set by double tapping a weight or reps box or by tapping the copy icon on that set row.
+- Once a week, review logged weights, reps, gym days, steps and sleep with the user before changing anything.
 
-- Let the user swap an exercise for a same muscle alternative when equipment is busy, and log the swap under the swapped exercise name so its history stays separate.
+- Double progression: when the user hits the top of the rep range on every set with 1 to 2 reps left, add the smallest weight step their equipment allows (about 2 to 5 percent for upper body and isolation lifts, about 5 to 10 percent for lower body compounds). If the smallest step is too big a jump, add reps or a set at the same weight instead.
 
-- Save each set as the user enters it, and show a short saved confirmation.
+- Keep the same exercises for a full block so progress can be compared like for like. Change an exercise only for pain, missing equipment, or a stall that persists.
 
-- Ask the user to stop a set when form breaks, even when reps are left, and to use a spotter or safety bars for heavy bench and squat work.
+- Deload by default after 4 to 8 weeks of hard training (6 weeks for intermediates): same exercises, about half the sets, easy effort. Deload earlier using the stall rules in personalisation.md. Beginners making steady progress can push it later.
 
-## Review progress and adjust
+- For a lagging muscle, ask the user which muscle it is before adding about 2 sets per week for it.
 
-- Review logged weight, reps, gym days, steps, and sleep with the user each week before you change the plan.
+- Offer a 5th training day only when the user recovers well from 4 days.
 
-- Add load by 2 to 10 percent when the user hits the top of the rep range on every set with 1 to 2 reps left, and use the smaller change for upper body and isolation lifts.
+- After each review, tell the user what changed, why, and what to watch next week.
 
-- Add volume for a muscle that lags after 4 to 6 weeks, using about 2 extra sets per week for that muscle or the optional bonus day.
+## Connectors (Muse only, if available)
 
-- Plan a deload in week 6 with the same exercises at about half the sets and easy effort, then build again.
+- Apple Health (`/opt/hatch/connectors/apple_healthkit/CONNECTOR.md`) or Health Connect (`/opt/hatch/connectors/google_health_connect/CONNECTOR.md`) for steps, sleep, workouts and body measurements from a phone.
 
-- Keep the same exercises for a full block so the user can compare like with like, and change an exercise only for pain, missing equipment, or a clear stall.
+- `muse.connector_search` and `muse.skill_search` to find more. On other platforms, skip this section and ask the user to enter the numbers.
 
-- Tell the user what changed, why it changed, and what to watch next week.
+## Sources
 
-## Available connectors
+- [WHO Guidelines on Physical Activity and Sedentary Behaviour (2020)](https://www.who.int/publications/i/item/9789240015128) for weekly aerobic targets.
 
-- [Apple Health](/opt/hatch/connectors/apple_healthkit/CONNECTOR.md) for steps, sleep, workouts, and body measurements synced from an iPhone.
+- [ISSN position stand: protein and exercise (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/) for protein intake.
 
-- [Health Connect](/opt/hatch/connectors/google_health_connect/CONNECTOR.md) for steps, sleep, workouts, and body measurements synced from an Android phone.
+- [ACSM position stand: progression models in resistance training (2009)](https://doi.org/10.1249/MSS.0b013e3181915670) for frequency, load, progression and rest. See `references/routine.md` for the full source list.
 
-- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
-
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
-
-## Websites
-
-- [ACSM resistance training guidelines](https://acsm.org/resistance-training-guidelines-update-2026/) for frequency, volume, load, and rest guidance.
-
-- [ISSN protein position stand](https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153/) for protein intake for exercising adults.
-
-- [WHO physical activity guidelines](https://www.change4health.gov.hk/en/physical_activity/guidelines/adults/index_t.html) for weekly aerobic activity targets.
-
-## Alternatives for better results
-
-- Ask the user to name a lagging muscle before you add volume, so the extra work goes where it helps most.
-
-- Offer a 5 day week with the optional bonus day only when the user recovers well from 4 days.
-
-- Offer a full body day as the 5th day when the user prefers variety over a bonus arms and core day.
-
-- Check the user's last logged session before you suggest a starting weight, and start light when there is no logged session.
-
-- Ask the user to track scale weight over 2 to 3 weeks before you set a calorie deficit, because one day of weight does not show a trend.
+- This is general information for healthy adults, not medical advice.

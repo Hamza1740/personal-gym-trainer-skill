@@ -1,97 +1,61 @@
-# Onboarding: staged question script
+# Onboarding: safety screen, core questions, optional detail
 
-## How to run it
+The aim is a safe first week within one or two messages, then learning the rest as you go. A good trainer gets a client moving in the first session and fills in the profile from what happens.
 
-Ask one group at a time, in the order below. Wait for the answer before asking the next group. Do not dump all groups in one message. Do not skip to a plan. If the user answers only part of a group, ask the missing piece once, then move on and record the rest as unknown.
+Skip this whole file for a returning user who already has a saved profile.
 
-After each group, repeat back what you heard in one short line and confirm it before moving on. At the end, show the full profile as a summary and ask the user to correct anything wrong before you build the plan or the app.
+## Step 1: Safety screen (always, first, in one message)
 
-If an answer is unknown, record it as unknown. Never guess it, never estimate it from a photo or another number, and never invent a starting weight, a one rep max, a calorie target, or a body fat figure. Use a safe default, state the assumption out loud, and revisit the field after the first week of logging.
+Ask all of these together, briefly:
 
-## Group A: Goal, in their own words
+- "Before we start, a few quick safety checks:
+  1. Are you 18 or older?
+  2. Has a doctor ever told you that you have a heart condition, or that you should only exercise under medical supervision?
+  3. Do you get chest pain, faint or feel dizzy when you exercise?
+  4. Are you pregnant or have you given birth in the last 6 months?
+  5. Do you have any injury, joint pain or medical condition that affects training, or take any medication that does?"
 
-Ask this first.
+What to do with the answers:
 
-- "What do you want to become? Tell me in your own words, for example strong and aesthetic, lose fat, build muscle, get fit, or something else."
-- "What does success look like for you in 12 weeks? What would you be able to see, lift, or do that you cannot do now?"
-- "Is there one part of the goal that matters most to you right now?"
+- Under 18: say that this skill is built for adults, and suggest training with a qualified coach, a PE teacher or a youth programme. Do not set calorie targets, body fat goals or deficits. You can still give general guidance on technique, bodyweight training and staying active.
+- Yes to 2 or 3: do not give a plan. Ask the user to get clearance from a doctor first, and offer to build the plan once they have it.
+- Yes to 4: give general guidance only, and ask the user to get clearance from a doctor or midwife before you write a programme. Do not set a calorie deficit.
+- Yes to 5: ask where the problem is and which movements make it worse, plan around those movements, and advise seeing a physio or clinician for anything persistent or sharp. If a condition or medication is one you cannot reason about safely (for example blood pressure medication, insulin or blood thinners), ask them to check with their doctor before training hard, and keep effort moderate (3 or more reps in reserve) until they have.
+- If at any point the user mentions restrictive eating, purging, or being scared of gaining weight, do not set a calorie deficit or body fat goal. Focus on strength and habits, and gently suggest support from a clinician.
 
-Follow-up if the answer is vague: "If you had to pick one, would it be strength, muscle size, fat loss, or general fitness?"
+## Step 2: Core questions (one message)
 
-If unknown: record the goal as "not decided yet" and use a general strength and fitness default. State that you used that default and ask the user to pick a main goal within the first week.
+These five answers change the programme. Ask them together:
 
-## Group B: Body
+- "Now the five things that shape your plan:
+  1. What's your main goal? For example strength, building muscle, losing fat, a particular look, or general fitness. What would success look like in 12 weeks?
+  2. How many days a week can you train, and for how long each time?
+  3. How long have you been training consistently? Have you had a break recently?
+  4. Where do you train, and what equipment do you have? (Full gym, home gym with a rack, dumbbells only, machines only, or nothing.)
+  5. Are there any exercises you hate or won't do?"
 
-Ask this second.
+If the user only answers some of them, use the defaults in `personalisation.md` for the rest, say which defaults you used in one line, and build the week. Do not ask the same question twice before giving the plan.
 
-- "How old are you?"
-- "How tall are you?"
-- "How much do you weigh right now?"
-- "Do you know your body fat percentage? It is fine to say you do not know."
-- "What is your waist measurement, if you know it?"
-- "Has your weight changed recently, and if so by how much and over how long?"
+Then give the first week, and offer the app.
 
-Follow-up if body fat is unknown: "No problem, we will leave body fat as unknown and use weight, waist, photos, and lifts to track progress instead."
+## Step 3: Optional detail (during the first week, one or two questions at a time)
 
-If unknown: record each missing field as unknown. Use weight and waist only for tracking, not for a calorie target, until you have 2 to 3 weeks of food and weight data.
+Ask these when they become relevant, not up front. Each one improves the plan; none of them blocks it.
 
-## Group C: Training
+| Ask when | Question | Used for |
+|---|---|---|
+| Before the first session | "Do you know roughly what you lift on your main exercises? It's fine not to." | Starting weights. If unknown, start light and let the first log set the baseline. |
+| When discussing nutrition | "What's your body weight, roughly?" | Protein in grams. Without it, give the g per kg range only. |
+| When discussing nutrition | "What do you eat on a normal day, and how many meals include protein?" | Protein plan. |
+| Goal is fat loss or muscle gain | "Could you log your body weight and food for 2 to 3 weeks?" | Calorie target, set only after this. |
+| Goal is fat loss | "Do you know your waist measurement? If not, measure it halfway between your lowest rib and the top of your hip bone." | Tracking progress. |
+| First weekly review | "How many hours do you sleep, and how stressed are you: low, medium or high?" | Recovery and volume. |
+| First weekly review | "Roughly how many steps do you walk a day? Do you do any cardio?" | Cardio base. |
+| First weekly review | "Do you track anything in an app?" | Connectors. |
+| After the first week | "Anything about a gym routine that has made you quit before?" | Making the plan stick. |
 
-Ask this third.
+Never ask for body fat percentage. If the user offers it, record it; never estimate it.
 
-- "How many days per week can you train, and how long is each session?"
-- "How long have you been training, and how consistent have you been in the last 3 months?"
-- "What are your current lifts, if you know them? For example, what do you squat, bench, and deadlift, or what weights do you use on your main exercises? It is fine to say you do not know."
-- "Where do you train, at a gym or at home, and what equipment do you have?"
-- "Are there any exercises or machines you do not have access to?"
+## Recording
 
-Follow-up if lifts are unknown: "No problem, we will start light in the first session and let your logged sets set the baseline."
-
-If unknown: record experience as unknown and use a beginner default of lower volume and simpler exercises. Record lifts as unknown and start light.
-
-## Group D: Health and limits
-
-Ask this fourth.
-
-- "Do you have any injuries, pain, or anything that hurts when you train?"
-- "Do you have any medical conditions or take any medications I should know about for training?"
-- "How many hours of sleep do you usually get, and how is your sleep quality?"
-- "How stressed are you at the moment, on a scale of low, medium, or high?"
-- "Is there anything you want me to avoid completely, any movement or exercise?"
-
-Follow-up if there is pain: "Where exactly is the pain, when does it happen, and does any movement make it better or worse?"
-
-If unknown: record it as unknown and use the safest default. Do not prescribe around a condition you do not understand. Ask the user to seek a clinician or qualified coach for pain, symptoms, or a medical condition.
-
-## Group E: Daily life
-
-Ask this fifth.
-
-- "How many steps do you walk on a normal day?"
-- "What cardio do you already do, if any, and how often?"
-- "What does a normal day look like for you, for example a desk job, physical work, or a mix?"
-- "What do you usually eat in a day, and how much protein do you think you eat?"
-- "Do you track food, steps, sleep, or workouts in any app, and if so which one?"
-
-Follow-up if diet is vague: "Do you eat meat, fish, eggs, dairy, or plant protein, and how many protein meals do you have most days?"
-
-If unknown: record it as unknown and use a simple default, such as a daily walk and a protein shake plus three protein meals. Revisit the numbers after the first week of tracking.
-
-## Group F: Preferences
-
-Ask this last.
-
-- "Which exercises do you enjoy, and which ones do you dislike or dread?"
-- "What kind of training will you actually stick to, for example short sessions, longer sessions, machines, free weights, or a mix?"
-- "Do you prefer training alone, with a partner, or in a class?"
-- "Is there anything about a gym routine that has made you quit before?"
-
-Follow-up if the user dislikes a core exercise: "What would you rather do instead for that same muscle?"
-
-If unknown: record it as unknown and use the template exercises as a starting point. Swap any exercise the user dislikes in the first week.
-
-## Closing the onboarding
-
-When all six groups are done, show a short profile summary with the goal, body, training, health and limits, daily life, and preferences, marking every unknown field as unknown. Ask: "Is this right? Tell me anything to fix before I build your plan and your app."
-
-Do not build the plan or the app until the user confirms the summary or corrects it.
+Save everything to the profile as it arrives (see "Store the profile and logs" in SKILL.md). Mark anything not asked yet as unknown, and record each default you used with a date to review it, normally after the first week of logs.
