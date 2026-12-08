@@ -87,11 +87,10 @@ Total: 30 exercises (24 core + 6 bonus).
 
 ## Protein and cardio
 
-- Protein in a deficit: 1.6-2.2 g per kg of body weight per day. Work out the grams from the user's own body weight, and spread intake across 3-5 meals or shakes.
-- General exercising adults: 1.4-2.0 g per kg per day is the ISSN range.
+- Protein, calories and supplements: see `nutrition.md`. This example's aesthetic goal uses 1.6 g per kg per day from the user's own body weight, spread across 3-5 meals.
 - Do not convert a fat-free-mass protein figure to a body-weight gram target without a measured body-fat percentage.
-- Cardio base: a 30-minute incline walk on most days, after a protein shake if that fits the user's routine. Do not hold the handrails, and build incline and speed gradually.
-- Fasted versus fed cardio does not change fat loss when calories are matched.
+- Cardio base: a 30-minute incline walk on most days, Do not hold the handrails, and build incline and speed gradually.
+- Fasted versus fed cardio makes little to no difference to fat loss when calories are matched.
 - Keep cardio and lifting at least 3 hours apart where possible, or lift first.
 - Fat loss needs a sustained energy deficit. Local exercise does not burn fat from one area first.
 
@@ -110,7 +109,7 @@ Total: 30 exercises (24 core + 6 bonus).
 - American College of Sports Medicine. ACSM Position Stand: Progression models in resistance training for healthy adults. Med Sci Sports Exerc. 2009;41(3):687-708. doi:10.1249/MSS.0b013e3181915670
 - Schoenfeld BJ, Ogborn D, Krieger JW. Dose-response relationship between weekly resistance training volume and increases in muscle mass. J Sports Sci. 2017;35(11):1073-1082.
 - Schoenfeld BJ, Grgic J, Krieger J. How many times per week should a muscle be trained to maximize muscle hypertrophy? J Sports Sci. 2019;37(11):1286-1295.
-- Jager R et al. ISSN Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20.
+- Jäger R et al. ISSN Position Stand: protein and exercise. J Int Soc Sports Nutr. 2017;14:20.
 - Morton RW et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength. Br J Sports Med. 2018;52(6):376-384.
 - Bell L et al. Integrating deloading into strength and physique sports training programmes. Sports Med Open. 2023.
 - Rogerson D et al. Deloading practices in strength and physique sports. Sports Med Open. 2024.

@@ -8,8 +8,8 @@ Apply the rules in this order: safety limits, days per week, experience, equipme
 
 ## Goal priorities
 
-- Fat loss as the main goal: keep lifting volume at the starting level, protect strength, set protein at the top of the 1.6 to 2.2 g per kg range, keep the daily walk, and raise steps before adding hard cardio. Do not add volume to fix a diet stall.
-- Muscle gain as the main goal: build volume toward the upper end of the 12 to 20 hard sets per muscle per week range, add load when the top of the rep range is hit, and keep protein at 1.6 to 2.2 g per kg per day. Use a small calorie surplus only after 2 to 3 weeks of weight tracking.
+- Fat loss as the main goal: keep lifting volume at the starting level, protect strength, set protein as `nutrition.md` gives for fat loss, keep the daily walk, and raise steps before adding hard cardio. Do not add volume to fix a diet stall.
+- Muscle gain as the main goal: build volume toward the upper end of the 12 to 20 hard sets per muscle per week range, add load when the top of the rep range is hit, and set protein and the small calorie surplus as `nutrition.md` gives, only after 2 to 3 weeks of weight tracking.
 - Strength as the main goal: put a heavy compound first on each day in the 4 to 8 rep range, rest 3 to 5 minutes on those lifts, and progress load before adding sets. Keep accessories lighter and shorter.
 - Aesthetic shape as the main goal: prioritise lateral delts, upper chest, lats, arms, and calves with direct work, and keep leg volume equal to upper body volume per muscle so the shape stays proportional. Do not cut leg work to add more upper body work.
 - General fitness as the main goal: use a balanced split, keep the volume at the starting level, and prioritise consistency and a daily walk over maximising any one muscle.
@@ -49,11 +49,11 @@ Apply the rules in this order: safety limits, days per week, experience, equipme
 - Body fat unknown: leave it as unknown, track weight, waist, photos, and lifts instead, and never estimate it.
 - Waist unknown: ask the user to measure it once, at the midpoint between the lowest rib and the top of the hip bone, and record it as unknown until then.
 - Lifts unknown: start light, use a weight the user could lift about 4 more times than the reps asked, and let the first logged session set the baseline.
-- Maintenance calories unknown: track food and weight for 2 to 3 weeks, then set a deficit of about 15 to 20 percent or about 400 to 500 calories per day, and adjust by 100 to 200 calories per day after 2 to 3 weeks of weekly average weight.
+- Maintenance calories unknown: log weight (and ideally food) for 2 to 3 weeks, then follow `nutrition.md` for the size of any deficit or surplus and how to adjust it.
 - Sleep unknown: ask the user to track it for a week, and use 7 to 9 hours as the target in the meantime.
 - Steps unknown: ask the user to track it for a week, and use a starting target of 7,000 steps per day, adding about 1,000 steps per day every 1 to 2 weeks toward 7,000 to 10,000.
 - Experience unknown: use the beginner default (6 to 10 hard sets per muscle per week), and move up after the first 2 weeks if the user recovers well and form is good.
-- Diet unknown: use a simple default of a protein shake plus three protein meals per day, and revisit it after the first week of tracking.
+- Diet unknown: ask what they eat and their food preferences before suggesting anything. Until then, the default is protein at each of 3 to 4 meals from foods they already eat. A shake is optional, not a default.
 
 ## Deload timing
 
@@ -65,7 +65,5 @@ Apply the rules in this order: safety limits, days per week, experience, equipme
 ## What to change first when progress stalls
 
 - Lifts flat for 2 to 3 weeks: check sleep, steps, protein, and whether weight is falling too fast, then add 2 sets per week to that muscle only, or swap the exercise variation for 4 weeks.
-- Weight and waist flat for 3 to 4 weeks: change one thing only, either cut 100 to 200 calories per day or add 2,000 to 3,000 steps per day, and hold it for 2 to 3 weeks.
-- Weight flat but waist down: do not change anything. This is recomposition, not a stall.
-- Weight falling faster than 1 percent per week and lifts falling: add 100 to 200 calories per day and cut hard cardio, and protect sleep.
+- Body weight changing too fast or too slowly, or a weight plateau: follow the calorie rules in `nutrition.md`. Weight falling faster than 1 percent a week for 3 weeks always needs more food, whatever the lifts are doing.
 - Lifts down for 2 sessions in a row with joint ache and poor sleep: bring the deload forward, do not cut calories further, and do not add volume.
