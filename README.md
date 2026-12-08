@@ -18,7 +18,7 @@ It is built for anyone who trains in a gym or at home, 2 to 6 days a week, wheth
 
 ### 1. Safety screen and core questions
 
-The agent checks age, heart symptoms, pregnancy, injuries and medications first. A red flag means referral to a doctor before any plan. It then asks the five questions that change the programme, all in one message, and builds the first week. Users can say "just start" to skip ahead with the stated defaults.
+The agent runs a safety screen first, modelled on standard pre-exercise screening: age, heart, blood pressure, diabetes, kidney and lung disease, symptoms, recent surgery or concussion, pregnancy and postpartum, injuries, medication, and eating-disorder history. A red flag means referral to a doctor before any plan. It then asks the five questions that change the programme, all in one message, and builds the first week. Users can say "just start" to skip ahead with the stated defaults.
 
 Optional detail (body weight, lifts, diet, sleep, steps) is asked one or two questions at a time during the first week. It never holds up the plan. The full script is in `references/onboarding.md`.
 
@@ -47,7 +47,7 @@ The app is built from their answers, not copied from the template.
 - Offers same-muscle exercise swaps when equipment is unavailable, and logs the swap under the swapped exercise name.
 - Progresses by the smallest available weight step (or adds reps) when the user hits the top of the rep range with 1 to 2 reps left.
 - Times deloads to training level (week 6 for intermediates), at about half the sets.
-- Sets protein at 1.4 to 2.0 g per kg per day (1.6 to 2.2 in a deficit), from the person's own body weight.
+- Sets protein and calorie targets from one rules file (`references/nutrition.md`), with a calorie floor, safe rates of loss and gain, and no targets at all for people where that would be unsafe.
 - Keeps a daily walk as the cardio base, and explains that fat loss comes from a sustained deficit, not spot reduction.
 
 ## Example
@@ -61,6 +61,7 @@ Alex is fictional. No real person's data is in this repo.
 - `SKILL.md` - agent instructions for the skill.
 - `skill.yaml` - optional metadata for platforms that read it (such as Muse). Agent Skills platforms use the `SKILL.md` frontmatter.
 - `references/onboarding.md` - the safety screen, the five core questions, and optional detail.
+- `references/nutrition.md` - the only source of nutrition numbers: protein, calories, rates of change, hydration, supplements, and who gets no targets.
 - `references/personalisation.md` - the decision rules for adapting the template.
 - `references/app.md` - the workout app spec: stack, data model, storage, screens and acceptance checks.
 - `references/routine.md` - one worked example routine (intermediate, 4 days), progression, deload, protein, cardio, and logging behaviour, with sources.
@@ -105,4 +106,4 @@ Fill in your own stats in conversation with your agent. Do not commit your logs,
 
 This skill is general information for a healthy adult, not medical advice. It does not replace assessment by a clinician, dietitian, or qualified coach, especially before a large calorie deficit, a very high protein intake, or maximal lifting.
 
-Stop and seek medical advice for chest pain, severe breathlessness, dizziness, fainting, or sharp joint pain. Warm up every session, stop a set when form breaks, and use a spotter or safety bars for heavy bench and squat work.
+Call your local emergency number for chest pain, fainting, or severe breathlessness that doesn't settle. Stop and get medical advice for sharp joint pain, a racing or irregular heartbeat, a sudden severe headache, numbness, or vision changes. Warm up every session, stop a set when form breaks, and use a spotter or safety bars for heavy bench and squat work.
