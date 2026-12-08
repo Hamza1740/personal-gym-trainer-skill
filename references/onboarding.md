@@ -40,15 +40,17 @@ Record the result in the profile: the date, each flag, and any clearance the use
 These five answers change the programme. Ask them together:
 
 - "Now the five things that shape your plan:
-  1. What's your main goal? For example strength, building muscle, losing fat, a particular look, or general fitness. What would success look like in 12 weeks?
+  1. What's your main goal? For example strength, building muscle, losing fat, a particular look, or general fitness. What would success look like in 12 weeks, in something we could measure or see?
   2. How many days a week can you train, and for how long each time?
   3. How long have you been training consistently? Have you had a break recently?
   4. Where do you train, and what equipment do you have? (Full gym, home gym with a rack, dumbbells only, machines only, or nothing.)
-  5. Are there any exercises you hate or won't do?"
+  5. Are there any exercises you hate or won't do, and has anything made you quit a gym routine before?"
+
+Turn the 12-week answer into one measurable marker and confirm it in one line (for example "So the marker is: +2 cm on your arms by 2 March?"). If their answer is vague, suggest one, and record it in the profile.
 
 If the user only answers some of them, use the defaults in `personalisation.md` for the rest, say which defaults you used in one line, and build the week. Do not ask the same question twice before giving the plan.
 
-Then give the first week, and offer the app.
+Before giving the first week, check any barbell lifts in it with the technique question in `personalisation.md`. Then give the first week, and offer the app.
 
 ## Step 3: Optional detail (during the first week, one or two questions at a time)
 
@@ -64,7 +66,6 @@ Ask these when they become relevant, not up front. Each one improves the plan; n
 | First weekly review | "How many hours do you sleep, and how stressed are you: low, medium or high?" | Recovery and volume. |
 | First weekly review | "Roughly how many steps do you walk a day? Do you do any cardio?" | Cardio base. |
 | First weekly review | "Do you track anything in an app?" | Connectors. |
-| After the first week | "Anything about a gym routine that has made you quit before?" | Making the plan stick. |
 
 Never ask for body fat percentage. If the user offers it, record it; never estimate it.
 

@@ -10,7 +10,7 @@ This skill is generic, not one fixed plan. It asks first, then builds a personal
 
 Instead of handing everyone the same routine, it runs a short safety screen, asks five core questions (goal, days, experience, equipment, dislikes), and gives a personalised first week straight away. It learns the rest during the first week, saves the profile and logs, and picks up where it left off next time.
 
-The plan is evidence based: each major muscle group at least twice a week, starting volume set by experience (6 to 10, 10 to 12 or 12 to 16 hard sets per muscle per week), progression when the top of the rep range is hit with reps left, and deloads timed to training level. The app logs weight and reps for every set, shows what was done last time before each workout, and offers same-muscle swaps when equipment is busy.
+The plan follows the research where there is research, and says when a rule is coaching convention instead. Starting volume is set by experience (6 to 10, 10 to 12 or 12 to 16 hard sets per muscle per week), effort and rep ranges are set by level, every session fits the user's stated time, weight goes up in small absolute steps, and stalls and deloads follow one clear ladder.
 
 It is built for anyone who trains in a gym or at home, 2 to 6 days a week, whether their goal is strength, muscle, fat loss, or an aesthetic shape. No personal data is included, and none is needed to use it: each person fills in their own details in conversation.
 
@@ -41,12 +41,14 @@ The app is built from their answers, not copied from the template.
 - Screens for safety, asks five core questions, and gives a first week straight away.
 - Saves the profile and logs, and continues from the last session instead of onboarding again.
 - Builds a week plan from their goal, schedule, experience, equipment, health, and preferences.
-- Trains each major muscle group at least twice per week, with starting volume set by experience, built up only when recovery allows.
+- Spreads each muscle's weekly volume over about two sessions, with starting volume, effort and rep ranges set by experience, and every session fitted to the user's time.
+- Checks technique before programming barbell lifts, and gives 2 to 3 cues per exercise.
 - Logs weight and reps separately for every set, with per-set weight changes, extra sets, and a copy-previous-set control.
 - Shows the last session, with date and per-set weight and reps, before every workout.
 - Offers same-muscle exercise swaps when equipment is unavailable, and logs the swap under the swapped exercise name.
-- Progresses by the smallest available weight step (or adds reps) when the user hits the top of the rep range with 1 to 2 reps left.
-- Times deloads to training level (week 6 for intermediates), at about half the sets.
+- Progresses in small absolute steps (2.5 to 5 kg lower body, 1 to 2.5 kg upper body), one change at a time.
+- Handles stalls with one ladder (check recovery, reset, change rep range, swap), and times deloads to training level.
+- Handles real life: missed sessions, short-on-time sessions, travel, and a weekly check-in with a fixed script, all without guilt.
 - Sets protein and calorie targets from one rules file (`references/nutrition.md`), with a calorie floor, safe rates of loss and gain, and no targets at all for people where that would be unsafe.
 - Keeps a daily walk as the cardio base, and explains that fat loss comes from a sustained deficit, not spot reduction.
 
@@ -64,7 +66,7 @@ Alex is fictional. No real person's data is in this repo.
 - `references/nutrition.md` - the only source of nutrition numbers: protein, calories, rates of change, hydration, supplements, and who gets no targets.
 - `references/personalisation.md` - the decision rules for adapting the template.
 - `references/app.md` - the workout app spec: stack, data model, storage, screens and acceptance checks.
-- `references/routine.md` - one worked example routine (intermediate, 4 days), progression, deload, protein, cardio, and logging behaviour, with sources.
+- `references/routine.md` - one worked example routine (intermediate, 4 days), with its weekly set counts, and the full source list.
 - `LICENSE` - MIT license.
 - `.gitignore` - keeps personal data, logs, photos, and credentials out of the repo.
 
