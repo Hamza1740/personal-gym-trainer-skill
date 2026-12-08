@@ -1,3 +1,5 @@
+# Optional metadata for platforms that read skill.yaml. Agents that use the
+# Agent Skills format read the frontmatter in SKILL.md instead.
 name: "personal-gym-trainer"
 title: "Personal Gym Trainer"
 description: "Use when someone wants a gym or home workout plan, a lifting programme, to log a workout, to track sets and reps, or to review progress, deloads or protein. Screens for safety, asks five core questions, gives a first week straight away, then builds a personalised workout app with per-set logging and adjusts the plan from the logs."
