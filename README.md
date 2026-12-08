@@ -1,12 +1,12 @@
 # Personal Gym Trainer
 
-A public, reusable skill, written for Muse (connector paths are Muse-specific; the rest works on any agent platform), that turns Muse into a personal gym trainer for each person who uses it.
+A public, reusable skill that turns any AI agent into a personal gym trainer for each person who uses it. It follows the open Agent Skills format (a `SKILL.md` with YAML frontmatter plus reference files), so it works with Claude, Claude Code and other agents that load skills. Agents that don't can still use it by having the files pasted in.
 
 This skill is generic, not one fixed plan. It asks first, then builds a personalised plan and a personalised workout app from the answers it is given. No two people should get the same plan unless their answers are the same.
 
 ## About
 
-**Personal Gym Trainer** is a skill for Muse that turns Muse into a personal gym trainer for whoever is using it.
+**Personal Gym Trainer** is an agent skill that turns your AI assistant into a personal gym trainer for whoever is using it.
 
 Instead of handing everyone the same routine, it runs a short safety screen, asks five core questions (goal, days, experience, equipment, dislikes), and gives a personalised first week straight away. It learns the rest during the first week, saves the profile and logs, and picks up where it left off next time.
 
@@ -18,7 +18,7 @@ It is built for anyone who trains in a gym or at home, 2 to 6 days a week, wheth
 
 ### 1. Safety screen and core questions
 
-Muse checks age, heart symptoms, pregnancy, injuries and medications first. A red flag means referral to a doctor before any plan. It then asks the five questions that change the programme, all in one message, and builds the first week. Users can say "just start" to skip ahead with the stated defaults.
+The agent checks age, heart symptoms, pregnancy, injuries and medications first. A red flag means referral to a doctor before any plan. It then asks the five questions that change the programme, all in one message, and builds the first week. Users can say "just start" to skip ahead with the stated defaults.
 
 Optional detail (body weight, lifts, diet, sleep, steps) is asked one or two questions at a time during the first week. It never holds up the plan. The full script is in `references/onboarding.md`.
 
@@ -26,13 +26,13 @@ It never invents a starting weight, a one rep max, a calorie target or a body fa
 
 ### 2. Personalised plan
 
-Muse builds the week with the decision rules in `references/personalisation.md`. `references/routine.md` is one worked example of those rules, not a template to copy. The rules cover fat loss, muscle gain, strength, aesthetic shape, and general fitness, 2 to 6 days per week, beginner to advanced volume, and full gym, dumbbell-only, home gym, machine-only, and no-equipment training.
+The agent builds the week with the decision rules in `references/personalisation.md`. `references/routine.md` is one worked example of those rules, not a template to copy. The rules cover fat loss, muscle gain, strength, aesthetic shape, and general fitness, 2 to 6 days per week, beginner to advanced volume, and full gym, dumbbell-only, home gym, machine-only, and no-equipment training.
 
 The template is only a starting point. A person who trains twice a week at home needs a different week from a person who trains five days a week in a full gym.
 
 ### 3. Personalised app
 
-After onboarding, Muse builds a personalised workout app for that person: their week view from their days and goal, their exercises with sets, reps, rest, and a short reason for each one, per-set weight and reps logging with a Last time display, a copy-previous control, an add-set control, and same-muscle swap options for when equipment is busy, plus a log view for daily habits, steps, sleep, weight, and waist.
+After onboarding, the agent builds a personalised workout app for that person: their week view from their days and goal, their exercises with sets, reps, rest, and a short reason for each one, per-set weight and reps logging with a Last time display, a copy-previous control, an add-set control, and same-muscle swap options for when equipment is busy, plus a log view for daily habits, steps, sleep, weight, and waist.
 
 The app is built from their answers, not copied from the template.
 
@@ -59,7 +59,7 @@ Alex is fictional. No real person's data is in this repo.
 ## Files
 
 - `SKILL.md` - agent instructions for the skill.
-- `skill.yaml` - skill name, title, description, and category.
+- `skill.yaml` - optional metadata for platforms that read it (such as Muse). Agent Skills platforms use the `SKILL.md` frontmatter.
 - `references/onboarding.md` - the safety screen, the five core questions, and optional detail.
 - `references/personalisation.md` - the decision rules for adapting the template.
 - `references/app.md` - the workout app spec: stack, data model, storage, screens and acceptance checks.
@@ -67,26 +67,39 @@ Alex is fictional. No real person's data is in this repo.
 - `LICENSE` - MIT license.
 - `.gitignore` - keeps personal data, logs, photos, and credentials out of the repo.
 
-## How to use it in Muse
+## Install
 
-### As a local custom skill
+The skill is the whole folder: `SKILL.md`, `references/`, and optionally `skill.yaml`. Get it with `git clone https://github.com/Hamza1740/personal-gym-trainer-skill` or by downloading the zip from GitHub.
 
-1. Copy this folder to `~/workspace/custom-skills/personal-gym-trainer/` so it sits beside `SKILL.md` and `skill.yaml`.
-2. Start a new Muse conversation.
-3. Ask Muse to act as your gym trainer, for example: "Design my week from the personal-gym-trainer skill" or "Log today's workout".
-4. Answer the safety check and the five core questions. You get a first week straight away. It will not invent starting weights, a one rep max, a calorie target, or a body fat figure.
+### Claude Code
 
-### From GitHub
+Copy the folder to `~/.claude/skills/personal-gym-trainer/` for all your projects, or to `.claude/skills/personal-gym-trainer/` inside one project. Start a new session and say "be my gym trainer".
 
-1. Clone this repo, or download it as a zip.
-2. Copy the folder into `~/workspace/custom-skills/` as above.
-3. Use it the same way in Muse.
+### Claude apps (claude.ai, desktop, mobile)
+
+Zip the folder so that `personal-gym-trainer/SKILL.md` is inside the zip, then upload it under Settings → Capabilities → Skills. Turn it on and start a chat with "be my gym trainer".
+
+### Other agents that support Agent Skills
+
+Put the folder wherever your agent loads skills from (see its docs). The agent reads the `name` and `description` in the `SKILL.md` frontmatter to decide when to use it.
+
+### Muse
+
+Copy the folder to `~/workspace/custom-skills/personal-gym-trainer/`. Muse reads `skill.yaml`.
+
+### Any other chatbot or agent
+
+If your tool doesn't support skills, paste the contents of `SKILL.md` as the first message or the custom instructions, then paste each file in `references/` after it. It works the same way; you just do the loading by hand.
+
+### Using it
+
+Answer the safety check and the five core questions and you get a first week straight away. Ask for the app when you're happy with the plan. Once a week, paste your app's exported JSON back in for a review.
 
 ## Privacy
 
 This repo contains no personal data. It has no names, ages, heights, weights, email addresses, photos, workout logs, health sync data, or other personal identifiers.
 
-Fill in your own stats in conversation with Muse. Do not commit your logs, photos, health exports, or credentials to this repo. The `.gitignore` blocks common personal-data files, but check before you push.
+Fill in your own stats in conversation with your agent. Do not commit your logs, photos, health exports, or credentials to this repo. The `.gitignore` blocks common personal-data files, but check before you push.
 
 ## Disclaimer
 
